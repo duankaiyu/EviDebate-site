@@ -1,0 +1,14 @@
+B1_single accuracy 33.7662% macro_f1 0.178861 OK
+B2_self_consistency5 accuracy 35.0649% macro_f1 0.177546 OK
+B3_roles_no_debate accuracy 35.0649% macro_f1 0.172377 OK
+M2_no_round2 accuracy 33.1169% macro_f1 0.164326 OK
+M1_evidebate accuracy 33.1169% macro_f1 0.164326 OK
+M1/M2 prediction differences (id, M2→M1, silver label):
+  cns_172fe7f7b1 R5 → OUT / OUT
+  cns_2888b562b6 OUT → R5 / OUT
+  cns_36829fdcb4 R5 → OUT / OUT
+  cns_c29230ef4d OUT → R5 / OUT
+Model-to-model agreement: 81/160 = 50.625%, kappa = 0.277384 (not human annotation)
+PPTX: 15 slides, speaker notes present
+Final Office/PDF/source hashes: all matched the publication archive
+PASS: frozen hashes, trace–prediction alignment, 154 test rows and all five metric sets reproduced.
